@@ -6,9 +6,10 @@ An interactive, client-side **Web GIS geoportal** mapping **commercial, aeroclub
 
 ## Preview
 
+**Live Demo:** [https://jaszczombrb10.github.io/geoportal_kj/](https://jaszczombrb10.github.io/geoportal_kj/)
+
 <!-- Add a screenshot at docs/screenshot-main.png and uncomment below: -->
 <!-- ![Geoportal Lotniczy Polski Screenshot](docs/screenshot-main.png) -->
-<!-- **Live Demo:** https://jaszczombRB10.github.io/geoportal_kj/ -->
 
 ## Key Features
 
